@@ -1,0 +1,15 @@
+.btn-primary {
+  @apply flex-1 px-6 py-3 bg-indigo-600 text-white font-semibold rounded-xl;
+}
+.btn-gray {
+  @apply px-6 py-3 bg-gray-100 rounded-xl;
+}
+.select-box {
+  @apply w-full px-4 py-3 border-2 border-gray-200 rounded-xl;
+}
+.rate-card {
+  @apply bg-gray-50 rounded-lg p-3 text-sm font-medium;
+}
+.result-gradient {
+  background: linear-gradient(135deg, #eef2ff, #ffffff);
+}
